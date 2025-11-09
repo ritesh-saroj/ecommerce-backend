@@ -1,0 +1,10 @@
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+    "name": "Wireless Mechanical Keyboard",
+    "description": "Premium typing experience with silent red switches.",
+    "price": 8999,
+    "quantity": 150,
+    "averageRating": 4.5 
+}

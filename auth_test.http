@@ -1,0 +1,8 @@
+### Test User Login
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "testuser3@mail.com",
+    "password": "test1234"
+}

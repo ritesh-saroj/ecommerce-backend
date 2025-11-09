@@ -1,0 +1,9 @@
+### Register New User
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+    "name": "Test User 3",
+    "email": "testuser3@mail.com",
+    "password": "test1234"
+}
